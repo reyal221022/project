@@ -1,0 +1,30 @@
+<h1>Student List</h1>
+
+<a href="/add">Add Student</a> |
+<a href="/average">Average CGPA</a> |
+<a href="/highest">Highest CGPA</a> |
+<a href="/lowest">Lowest CGPA</a>
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Department</th>
+<th>CGPA</th>
+<th>Actions</th>
+</tr>
+
+{% for student in students %}
+<tr>
+<td>{{ student["name"] }}</td>
+<td>{{ student["email"] }}</td>
+<td>{{ student["department"] }}</td>
+<td>{{ student["cgpa"] }}</td>
+
+<td>
+<a href="/edit/{{ student['id'] }}">Edit</a>
+<a href="/delete/{{ student['id'] }}">Delete</a>
+</td>
+</tr>
+{% endfor %}
+</table>

@@ -1,0 +1,12 @@
+<h1>{{ title }}</h1>
+
+{% if student %}
+<p>Name: {{ student["name"] }}</p>
+<p>CGPA: {{ student["cgpa"] }}</p>
+{% endif %}
+
+{% if value %}
+<p>Value: {{ value }}</p>
+{% endif %}
+
+<a href="/">Back</a>
